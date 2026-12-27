@@ -1,8 +1,8 @@
 # M4RUN v1.1.0
 
-[M4RUN-v1.1.0.zip](https://github.com/sosborne-godaddy/M4RUN/releases/download/v1.1.0/M4RUN-v1.1.0.zip) · [M4RUN.ROM](https://github.com/sosborne-godaddy/M4RUN/releases/download/v1.1.0/M4RUN.ROM) · [SHA256SUMS.txt](https://github.com/sosborne-godaddy/M4RUN/releases/download/v1.1.0/SHA256SUMS.txt)
+[M4RUN-v1.1.0.zip](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/M4RUN-v1.1.0.zip) · [M4RUN.ROM](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/M4RUN.ROM) · [SHA256SUMS.txt](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/SHA256SUMS.txt)
 
-M4SAVE v2 supports records anywhere in a 16 KiB save file. Existing M4SAVE v1 games and saves need no changes. Games must implement M4 support to save through either launcher. [Release notes](https://github.com/sosborne-godaddy/M4RUN/releases/tag/v1.1.0)
+M4SAVE v2 supports records anywhere in a 16 KiB save file. Existing M4SAVE v1 games and saves need no changes. Games must implement M4 support to save through either launcher. [Release notes](https://github.com/flibblesan1984/M4RUN/releases/tag/v1.1.0)
 
 **Launch Amstrad Plus cartridges straight from BASIC with a single command.**
 
