@@ -111,3 +111,9 @@ Keep `m4run.asm`, `full.asm` and `picker.asm` together. Run RASM from this folde
 ```sh
 rasm m4run.asm -ob rebuilt.rom
 ```
+
+## Licence
+
+M4RUN, including its launcher, cartridge picker and shared save reader, is available under the [MIT License](LICENSE). Keep the copyright and permission notice with copies or substantial portions of the software, including redistributed ROM builds.
+
+The licence covers M4RUN itself. M4 firmware, other launchers and cartridges you run have their own terms.
