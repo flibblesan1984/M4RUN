@@ -104,6 +104,18 @@ If something goes wrong
   Use |M4RUN again after correcting the problem. The previous image
   may still be flashed.
 
+M4RUN v1.1.1 hardware tests
+--------------------------
+M4RUN v1.1.1 passed deployment tests on the same Amstrad Plus and
+original Duke M4 board with Duke's firmware 2.0.8 and Juergen Leber's
+firmware 3.0.4. On both versions, M4 Deploy's standard UPDATE.BAS
+launched Midnight Run GX automatically and the game restored the
+existing high score.
+
+On 3.0.4, the released ROM replaced an existing CPR. After the board
+returned to 2.0.8, the tester deleted the CPR before deploying again,
+confirming that a fresh upload also found the existing save.
+
 Tests on an Amstrad Plus with M4 firmware 2.0.8 confirmed that the
 picker launched a game and loaded its existing save. Direct launch
 worked with both Hexagon GX examples above. Additional tests ran in

@@ -104,6 +104,10 @@ Cartridges with identical filenames share the same root save, even if they're in
 
 ## Tested on real hardware
 
+M4RUN v1.1.1 passed deployment tests on the same Amstrad Plus and original Duke M4 board with Duke's firmware 2.0.8 and Juergen Leber's firmware 3.0.4. On both versions, M4 Deploy's standard UPDATE.BAS launched Midnight Run GX automatically and the game restored the existing high score.
+
+On 3.0.4, the released ROM replaced an existing CPR. After the board returned to 2.0.8, the tester deleted the CPR before deploying again, confirming that a fresh upload also found the existing save.
+
 The shared save fix was confirmed on a real Plus. The v1.0 ROM was tested on an Amstrad Plus with M4 firmware 2.0.8. The picker launched a game and loaded its existing save. Hexagon GX also launched directly using both its filename and its full path.
 
 ## Build from source
