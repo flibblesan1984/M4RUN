@@ -1,4 +1,6 @@
-# M4RUN v1.1.0
+# M4RUN v1.1.1
+
+M4RUN now selects the M4 ROM from RAM before triggering commands that return replies. This addresses missing or repeated cartridge entries and launch failures observed with M4 firmware 3.0.4. The save format and BASIC commands are unchanged.
 
 M4SAVE v2 supports records anywhere in a 16 KiB save file. Existing M4SAVE v1 games and saves need no changes. Games must implement M4 support to save through either launcher.
 

@@ -635,8 +635,7 @@ sendLoop:
     inc hl
     djnz sendLoop
 exchange:
-    ld bc,#fc00
-    out (c),c
+    ; Enter RAM before triggering the M4. No launcher ROM fetch follows the OUT.
     jp (iy)
 header:
     ld bc,#fe00
@@ -664,6 +663,8 @@ reader:
     ld c,(iy+slot)
     call #b90f
     push bc
+    ld bc,#fc00
+    out (c),c
     ld hl,(#ff02)
     push ix
     pop de
@@ -715,7 +716,7 @@ done:
 
     include "picker.asm"
 
-banner: db "M4 Run v1.1 - |M4RUN",13,10,0
+banner: db "M4 Run v1.1.1 - |M4RUN",13,10,0
 msgSpace: db "M4RUN: Not enough free BASIC RAM",13,10,0
 msgUsage: db "Use |M4RUN or |M4RUN,",34,"Game.cpr",34,13,10,0
 msgCart: db "M4RUN: Cannot read CPR",13,10,0

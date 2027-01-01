@@ -1,4 +1,6 @@
-M4RUN v1.1.0
+M4RUN v1.1.1
+
+M4RUN now selects the M4 ROM from RAM before triggering commands that return replies. This addresses missing or repeated cartridge entries and launch failures observed with M4 firmware 3.0.4. The save format and BASIC commands are unchanged.
 
 Back up saves and replace the existing launcher in its slot with M4RUN.ROM. Keep the M4 ROM enabled. Reset to a fresh BASIC prompt. Use only one copy of each launcher.
 
@@ -20,7 +22,7 @@ Installation
 1. Keep the M4 board ROM enabled. Install M4RUN.ROM in a free
    expansion ROM slot, for example slot 4. Leave your other ROMs
    in place. Disable the old experimental M4CTR helper if present.
-2. Reset the Plus and enter BASIC. Look for "M4 Run v1.1 - |M4RUN".
+2. Reset the Plus and enter BASIC. Look for "M4 Run v1.1.1 - |M4RUN".
 3. Type |M4RUN to choose a cartridge, or give its filename directly.
 
 Choosing a cartridge

@@ -1,8 +1,10 @@
-# M4RUN v1.1.0
+# M4RUN v1.1.1
 
-[M4RUN-v1.1.0.zip](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/M4RUN-v1.1.0.zip) · [M4RUN.ROM](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/M4RUN.ROM) · [SHA256SUMS.txt](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.0/SHA256SUMS.txt)
+M4RUN now selects the M4 ROM from RAM before triggering commands that return replies. This addresses missing or repeated cartridge entries and launch failures observed with M4 firmware 3.0.4. The save format and BASIC commands are unchanged.
 
-M4SAVE v2 supports records anywhere in a 16 KiB save file. Existing M4SAVE v1 games and saves need no changes. Games must implement M4 support to save through either launcher. [Release notes](https://github.com/flibblesan1984/M4RUN/releases/tag/v1.1.0)
+[M4RUN-v1.1.1.zip](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.1/M4RUN-v1.1.1.zip) · [M4RUN.ROM](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.1/M4RUN.ROM) · [SHA256SUMS.txt](https://github.com/flibblesan1984/M4RUN/releases/download/v1.1.1/SHA256SUMS.txt)
+
+M4SAVE v2 supports records anywhere in a 16 KiB save file. Existing M4SAVE v1 games and saves need no changes. Games must implement M4 support to save through either launcher. [Release notes](https://github.com/flibblesan1984/M4RUN/releases/tag/v1.1.1)
 
 **Launch Amstrad Plus cartridges straight from BASIC with a single command.**
 
@@ -33,7 +35,7 @@ The ZIP includes **M4RUN.ROM** and a text guide. No games or save files are incl
 
 1. Extract the ZIP and install `M4RUN.ROM` in a free expansion ROM slot, such as slot 4. Keep the M4 board ROM enabled.
 2. If you installed the experimental M4CTR helper, disable it.
-3. Reset the Plus and enter BASIC. Look for `M4 Run v1.1 - |M4RUN` in the startup banner.
+3. Reset the Plus and enter BASIC. Look for `M4 Run v1.1.1 - |M4RUN` in the startup banner.
 
 ## Launching a cartridge
 
